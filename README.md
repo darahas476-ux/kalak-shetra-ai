@@ -54,3 +54,11 @@ licence MIT
 ---
 
 *Built with ❤️ for India's artisans and their craftsmanship.*
+
+
+
+## 📱 Download KalaKriti
+
+[⬇️ Download KalaKriti for Android](https://github.com/darahas476-ux/kalak-shetra-ai/releases/latest/download/app-arm64-v8a-release.apk)
+
+
