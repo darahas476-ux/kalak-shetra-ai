@@ -46,6 +46,9 @@ The project represents our effort to combine social impact, accessibility, and a
 
 We envision a digital ecosystem where an artisan's ability to participate in the marketplace is not determined by their literacy, language, or technical background.
 
+
+
+licence MIT
 **Technology should adapt to people, not the other way around.**
 
 ---
